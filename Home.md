@@ -25,5 +25,7 @@
 * 17.02.17 - Kegeln im alten Schalthaus in Darmstadt
 * 17.03.17 - Chili/Poker/Werwolf bei Julez
 * 27.04.17 - Café Chaos
+* ...
+* 30.07.17 - [Grillen im Ostpark Frankfurt](https://github.com/TribuneX/ist-stammtisch/wiki/Grillen-im-Ostpark-Frankfurt)
 
 
