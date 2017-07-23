@@ -27,8 +27,10 @@ Sonntag, 30. Juli 2017
     1. Sascha
 * Fleisch:
 * Käse: 
+    1. Grillkäse: Ronny
 * Gemüse:
 * Brot:
+    1. Baguettes: Ronny
 * Saucen:
 * Spiele:
     1. Kartenspiel: Sascha
