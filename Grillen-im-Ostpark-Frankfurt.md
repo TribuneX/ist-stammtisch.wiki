@@ -28,19 +28,24 @@ Sonntag, 30. Juli 2017
     1. Sascha
 * Fleisch:
     1. Kartoffelbratwürste: Milan
+    2. 6 Putensteaks: Julian
 * Käse: 
     1. Grillkäse: Ronny
 * Gemüse:
 * Brot:
     1. Baguettes: Ronny
 * Saucen:
+    1. BBQ Sauce: Julian
 * Spiele:
     1. Kartenspiel: Sascha
 * Getränke:
     1. 2x 6 Bier: Milan
+    2. 2 Flaschen Rotwein: Julian
 * Decken:
     1. Milan
 * Sonstiges:
+    1. Guten Laune: Alle
+    2. Sonne: Alle
 
 ## Alternative bei schlechtem Wetter:
 TODO
