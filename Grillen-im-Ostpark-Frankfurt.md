@@ -23,9 +23,11 @@ Sonntag, 30. Juli 2017
 ### Packliste:
 * Grill: 
     1. Sascha
+    2. Milan (+ Gas)
 * Kohle: 
     1. Sascha
 * Fleisch:
+    1. Kartoffelbratwürste: Milan
 * Käse: 
     1. Grillkäse: Ronny
 * Gemüse:
@@ -35,6 +37,9 @@ Sonntag, 30. Juli 2017
 * Spiele:
     1. Kartenspiel: Sascha
 * Getränke:
+    1. 2x 6 Bier: Milan
+* Decken:
+    1. Milan
 * Sonstiges:
 
 ## Alternative bei schlechtem Wetter:
