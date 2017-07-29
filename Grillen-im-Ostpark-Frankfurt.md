@@ -32,6 +32,7 @@ Sonntag, 30. Juli 2017
     1. Grillkäse: Ronny
 * Salat:
     1. Kartoffelsalat (fleisch+ vegi): Sebastian
+    1. Gurkensalat: Sascha
 * Brot:
     1. Baguettes: Ronny
     1. Weißbrot: Sebastian
@@ -42,6 +43,7 @@ Sonntag, 30. Juli 2017
 * Getränke:
     1. 2x 6 Bier: Milan
     1. 2 Flaschen Rotwein: Julian
+    1. Softdrinks: Sascha
 * Decken:
     1. Milan
     1. Sascha
@@ -50,7 +52,7 @@ Sonntag, 30. Juli 2017
     2. Sonne: Alle
 
 ## Alternative bei schlechtem Wetter:
-TODO
+    1. Gibt kein schlechtes Wetter!
 
 Irgendwas vergessen?
 
