@@ -48,7 +48,7 @@ Sonntag, 30. Juli 2017
     1. Milan
     1. Sascha
 * Sonstiges:
-    1. 10x Teller / 15x Plastikbecker
+    1. 10x Teller / 15x Plastikbecher
     1. Guten Laune: Alle
     1. Sonne: Alle
    
