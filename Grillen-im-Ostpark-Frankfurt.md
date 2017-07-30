@@ -48,8 +48,10 @@ Sonntag, 30. Juli 2017
     1. Milan
     1. Sascha
 * Sonstiges:
+    1. 10x Teller / 15x Plastikbecker
     1. Guten Laune: Alle
-    2. Sonne: Alle
+    1. Sonne: Alle
+   
 
 ## Alternative bei schlechtem Wetter:
     1. Gibt kein schlechtes Wetter!
