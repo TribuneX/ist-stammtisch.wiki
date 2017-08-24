@@ -27,5 +27,4 @@
 * 27.04.17 - Café Chaos
 * 09.06.17 - Restaurant neben Khan der mongolische Grill
 * 30.07.17 - [Grillen im Ostpark Frankfurt](https://github.com/TribuneX/ist-stammtisch/wiki/Grillen-im-Ostpark-Frankfurt)
-
-
+* 27.08.17 - [Grillen im Herrngarten](https://github.com/TribuneX/ist-stammtisch/wiki/Grillen-im-Herrngarten)
