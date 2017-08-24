@@ -5,7 +5,7 @@ Sonntag, 27. August 2017
 14:00 Uhr
 
 ## Ort:
-[Herrngarten Darmstadt]
+Herrngarten Darmstadt
 
 ## Teilnehmer:
 1. Sascha
