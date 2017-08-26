@@ -14,15 +14,19 @@ Herrngarten Darmstadt
 
 ### Packliste:
 * Grill: 
+1. Grill: Sebastian Beck
 
 * Fleisch:
     1. Bratwürste: Sascha
 
 * Käse: 
-    1. Grillkäse: 
+    1. Grillkäse: Sebastian Beck
 * Salat:
+1. Radischenquark: Sebastian Beck
 
 * Brot:
+1. Baguette: Sebastian Beck
+
 
 * Saucen:
     
