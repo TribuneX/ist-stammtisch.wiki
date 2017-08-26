@@ -8,24 +8,23 @@ Sonntag, 27. August 2017
 Herrngarten Darmstadt
 
 ## Teilnehmer:
-1. Sascha
-1. ...
+1. Sebastian Beck
 
 
 ### Packliste:
 * Grill: 
-1. Grill: Sebastian Beck
+    1. Grill: Sebastian Beck
 
 * Fleisch:
-    1. Bratwürste: Sascha
+    
 
 * Käse: 
     1. Grillkäse: Sebastian Beck
 * Salat:
-1. Radischenquark: Sebastian Beck
+    1. Radischenquark: Sebastian Beck
 
 * Brot:
-1. Baguette: Sebastian Beck
+    1. Baguette: Sebastian Beck
 
 
 * Saucen:
