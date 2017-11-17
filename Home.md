@@ -28,3 +28,5 @@
 * 09.06.17 - Restaurant neben Khan der mongolische Grill
 * 30.07.17 - [Grillen im Ostpark Frankfurt](https://github.com/TribuneX/ist-stammtisch/wiki/Grillen-im-Ostpark-Frankfurt)
 * 27.08.17 - [Grillen im Herrngarten](https://github.com/TribuneX/ist-stammtisch/wiki/Grillen-im-Herrngarten)
+* 16.10.17 - Riwwelmaddes, Darmstadt
+* 17.11.17 - eatDOORI, Frankfurt
